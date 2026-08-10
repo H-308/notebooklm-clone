@@ -28,7 +28,8 @@ This project implements an autonomous AI agent capable of performing local **RAG
 Make sure you have `uv` installed, then run:
 ```bash
 uv sync
-   2. Configure Environment Variables
+```
+### 2. Configure Environment Variables
 Copy the example environment file and fill in your API keys:
 
 Bash
@@ -41,7 +42,7 @@ Cohere API Key
 
 Firecrawl API Key (FIRECRAWL_API_KEY)
 
- 3. Run the Application
+### 3. Run the Application
 Start the server and launch the web interface:
 
 Bash
